@@ -1,0 +1,22 @@
+{
+  "routes": {
+    "/": {},
+    "/about": {},
+    "/add-bank-card": {},
+    "/deposit-record": {},
+    "/gift": {},
+    "/home": {},
+    "/invest": {},
+    "/invite": {},
+    "/mission": {},
+    "/orders": {},
+    "/recharge": {},
+    "/set-trade-password": {},
+    "/settings": {},
+    "/signin": {},
+    "/signup": {},
+    "/team": {},
+    "/withdrawal": {},
+    "/withdrawal-record": {}
+  }
+}
